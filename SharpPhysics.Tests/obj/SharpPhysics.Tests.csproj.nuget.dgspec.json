@@ -1,0 +1,212 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\sharpPhysics\\SharpPhysics.Tests\\SharpPhysics.Tests.csproj": {}
+  },
+  "projects": {
+    "D:\\sharpPhysics\\physics\\SharpPhysics.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\sharpPhysics\\physics\\SharpPhysics.csproj",
+        "projectName": "SharpPhysics",
+        "projectPath": "D:\\sharpPhysics\\physics\\SharpPhysics.csproj",
+        "packagesPath": "C:\\Users\\Tyler\\.nuget\\packages\\",
+        "outputPath": "D:\\sharpPhysics\\physics\\obj\\",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "CentralPackageTransitivePinningEnabled": true,
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Tyler\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "noWarn": [
+            "NU1507"
+          ],
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "SFML.Net": {
+              "target": "Package",
+              "version": "[2.6.0, )",
+              "versionCentrallyManaged": true
+            }
+          },
+          "centralPackageVersions": {
+            "CSFML": "2.6.1",
+            "MSTest": "3.8.2",
+            "SFML.Audio": "2.6.0",
+            "SFML.Graphics": "2.6.0",
+            "SFML.Net": "2.6.0",
+            "SFML.System": "2.6.0",
+            "SFML.Window": "2.6.0"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\sharpPhysics\\SharpPhysics.Tests\\SharpPhysics.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\sharpPhysics\\SharpPhysics.Tests\\SharpPhysics.Tests.csproj",
+        "projectName": "SharpPhysics.Tests",
+        "projectPath": "D:\\sharpPhysics\\SharpPhysics.Tests\\SharpPhysics.Tests.csproj",
+        "packagesPath": "C:\\Users\\Tyler\\.nuget\\packages\\",
+        "outputPath": "D:\\sharpPhysics\\SharpPhysics.Tests\\obj\\",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "CentralPackageTransitivePinningEnabled": true,
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Tyler\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\sharpPhysics\\physics\\SharpPhysics.csproj": {
+                "projectPath": "D:\\sharpPhysics\\physics\\SharpPhysics.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "noWarn": [
+            "NU1507"
+          ],
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "CSFML": {
+              "target": "Package",
+              "version": "[2.6.1, )",
+              "versionCentrallyManaged": true
+            },
+            "MSTest": {
+              "target": "Package",
+              "version": "[3.8.2, )",
+              "versionCentrallyManaged": true
+            },
+            "SFML.Audio": {
+              "target": "Package",
+              "version": "[2.6.0, )",
+              "versionCentrallyManaged": true
+            },
+            "SFML.Graphics": {
+              "target": "Package",
+              "version": "[2.6.0, )",
+              "versionCentrallyManaged": true
+            },
+            "SFML.Net": {
+              "target": "Package",
+              "version": "[2.6.0, )",
+              "versionCentrallyManaged": true
+            },
+            "SFML.System": {
+              "target": "Package",
+              "version": "[2.6.0, )",
+              "versionCentrallyManaged": true
+            },
+            "SFML.Window": {
+              "target": "Package",
+              "version": "[2.6.0, )",
+              "versionCentrallyManaged": true
+            }
+          },
+          "centralPackageVersions": {
+            "CSFML": "2.6.1",
+            "MSTest": "3.8.2",
+            "SFML.Audio": "2.6.0",
+            "SFML.Graphics": "2.6.0",
+            "SFML.Net": "2.6.0",
+            "SFML.System": "2.6.0",
+            "SFML.Window": "2.6.0"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
